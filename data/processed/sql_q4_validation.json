@@ -1,0 +1,6 @@
+{
+ "auc_in_sample": 0.8154853840149621,
+ "auc_score_holdout": 0.8305000619999328,
+ "auc_logit_same_features_holdout": 0.8538644455390535,
+ "top200_min_score": 0.616
+}

@@ -1,0 +1,5 @@
+balance_cohort,total_customers,churned_customers,churn_rate,avg_credit_score,avg_num_products,churn_rate_vs_bank
+1. Zero Balance,3617,500,0.1382,649.5,1.78,0.68
+2. Low (1-50k),75,26,0.3467,655.9,1.44,1.7
+3. Mid (50k-150k),5339,1287,0.2411,650.9,1.38,1.18
+4. High (150k+),969,224,0.2312,652.3,1.4,1.13

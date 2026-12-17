@@ -1,0 +1,16 @@
+feature,odds_ratio,ci_lo,ci_hi,significant
+Age 18-30,0.4365,0.3516,0.5213,True
+Age 46-60,3.6299,2.9823,4.4874,True
+Age 60+,1.6753,1.2841,2.2185,True
+1 product,4.6802,4.0857,5.5195,True
+3+ products,78.876,56.6957,108.9888,True
+Inactive,1.9813,1.7399,2.2894,True
+Inactive x age 46+,2.6472,1.9889,3.4981,True
+Germany,2.65,2.2718,3.1319,True
+Spain,1.0558,0.9063,1.2259,False
+Female,1.6831,1.4819,1.8779,True
+Zero balance,1.1708,0.9808,1.382,False
+Has credit card,0.9308,0.8277,1.0446,False
+Tenure (+1 yr),0.9797,0.957,0.9988,True
+Credit score (+100),0.9419,0.8876,1.0081,False
+Salary (+EUR 10k),1.0033,0.9921,1.0138,False

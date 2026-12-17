@@ -1,0 +1,5 @@
+model,auc
+join keys (A),0.721
+join keys + joined B behaviour (A),0.719
+demographics (BankChurners),0.5
+real transaction behaviour (BankChurners),0.888

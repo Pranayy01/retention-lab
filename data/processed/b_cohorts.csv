@@ -1,0 +1,5 @@
+cohort,cardholders,txn_per_month,median_txn,annual_spend,age,online_share,any_fraud,fraud_exposure
+Everyday small-ticket,291,115.627,37.16,82384.714,46.0,0.155,0.739,0.004
+Heavy all-rounder,192,88.937,53.725,100943.087,41.0,0.159,0.766,0.004
+Light & low-value,204,30.667,38.388,28871.152,53.0,0.154,0.789,0.011
+Occasional big-ticket,221,30.669,51.69,38068.916,53.0,0.116,0.742,0.01
