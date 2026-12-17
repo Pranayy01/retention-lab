@@ -2,6 +2,8 @@
 
 **Why do bank customers leave, and which product changes could keep them?**
 
+**▶ Live dashboard: [pranayy01.github.io/retention-lab](https://pranayy01.github.io/retention-lab/)** · [Full report (PDF)](report/retention_lab_report.pdf)
+
 A product analytics case study of churn at a European retail bank, run on public datasets. It covers the full path from messy raw data to tested product bets: a data-quality audit, behavioural analysis, segmentation, a SQL risk score, a check of every key finding against a second independent bank, a designed A/B test, and an interactive dashboard where every number is calculated by the pipeline.
 
 ![The Retention Lab dashboard](docs/screenshots/dashboard.png)
